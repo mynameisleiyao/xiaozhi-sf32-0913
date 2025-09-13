@@ -1,0 +1,4 @@
+source "G:/Desktop/ProjectJamal/SF32_GITEE/xiaozhi-sf32/xiaozhi-sf32_0913/xiaozhi-sf32/app/boards/sf32lb52-xty-ai-tht/hcpu/Kconfig.board"
+source "$SIFLI_SDK/customer/boards/Kconfig.v2"
+source "$SIFLI_SDK/Kconfig.v2"
+rsource "Kconfig.proj"
